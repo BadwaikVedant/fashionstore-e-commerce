@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 General Discussion
+    url: https://github.com/BadwaikVedant/fashionstore-e-commerce/discussions
+    about: Ask questions, share ideas, and discuss general topics about FashionStore
+  - name: 📧 Email Support
+    url: mailto:vedant.badwaik@example.com
+    about: Contact the author directly for private support
+  - name: 🐛 Report Security Issue
+    url: https://github.com/BadwaikVedant/fashionstore-e-commerce/security/advisories
+    about: Please report security vulnerabilities privately

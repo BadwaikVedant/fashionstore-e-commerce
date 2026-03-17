@@ -1,8 +1,52 @@
 # 🛍️ FashionStore - Professional E-commerce Platform
 
-A full-stack e-commerce application built with **React.js** and **Spring Boot**, featuring a modern UI, secure authentication, and comprehensive admin panel.
+[![Java Version](https://img.shields.io/badge/Java-17-orange.svg)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-green.svg)](https://spring.io/projects/spring-boot)
+[![React](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.0-38B2AC.svg)](https://tailwindcss.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-blue.svg)](https://www.mysql.com/)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 📋 Table of Contents
+**FashionStore** – Modern full-stack e-commerce platform built with React and Spring Boot. Features product management with image uploads, JWT authentication, admin dashboard and secure APIs. Tech stack: React 18, TypeScript, Tailwind CSS, Spring Boot, MySQL, JWT and Three.js. Includes cart system and animated UI experience.
+
+---
+
+## 🌟 Key Highlights
+
+- 🚀 **Modern Tech Stack**: React 18 + Spring Boot 3.2 + MySQL 8
+- 🎨 **Professional UI**: Tailwind CSS + shadcn/ui + Three.js animations
+- 🔐 **Secure Authentication**: JWT-based auth with role-based access
+- 📱 **Responsive Design**: Mobile-first approach with smooth animations
+- 🛍️ **Complete E-commerce**: Products, cart, orders, payments ready
+- 📸 **Image Management**: Advanced upload system with drag & drop
+- 🎯 **Admin Dashboard**: Comprehensive management panel
+- ⚡ **Production Ready**: Scalable architecture with best practices
+
+---
+
+## � Quick Start
+
+**Prerequisites:**
+- Node.js 18+ & npm
+- Java 17+ & Maven
+- MySQL 8.0+
+
+**One-Command Setup:**
+```bash
+# Clone and setup
+git clone https://github.com/BadwaikVedant/fashionstore-e-commerce.git
+cd fashionstore-e-commerce
+
+# Start everything (run start-project.bat on Windows)
+./start-project.sh
+```
+
+**Manual Setup:** See [Installation Guide](#installation) below
+
+---
+
+## �📋 Table of Contents
 
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -268,6 +312,23 @@ Once the backend is running, access the API documentation:
 - CORS configuration
 - HTTPS ready
 
+## 🔑 Demo Access
+
+### 🎯 Live Demo
+**Coming Soon!** (Deploying to production)
+
+### 👤 Admin Credentials
+- **Email**: `admin@fashionstore.com`
+- **Password**: `admin123`
+- **Admin Panel**: `http://localhost:3000/admin`
+
+### 🛍️ Test User
+- **Email**: `user@test.com`
+- **Password**: `User@123`
+- **Customer Portal**: `http://localhost:3000`
+
+---
+
 ## 🎨 Default Credentials
 
 ### Admin Account
@@ -356,34 +417,79 @@ VITE_API_URL=http://localhost:8080/api
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+We welcome contributions! Please follow our guidelines:
 
-## 📄 License
+### 📋 Development Workflow
+1. **Fork** the repository
+2. **Create** a feature branch (`git checkout -b feature/amazing-feature`)
+3. **Commit** your changes (`git commit -m 'Add amazing feature'`)
+4. **Push** to the branch (`git push origin feature/amazing-feature`)
+5. **Open** a Pull Request
 
-This project is private and proprietary. All rights reserved.
+### 🎯 Contribution Areas
+- � **Bug Fixes**: Help us squash bugs!
+- ✨ **New Features**: Suggest and implement new features
+- 📚 **Documentation**: Improve docs and guides
+- 🎨 **UI/UX**: Enhance user experience
+- ⚡ **Performance**: Optimize and speed up
 
-## 👥 Authors
-
-- **Developer** - Initial work
-
-## 🙏 Acknowledgments
-
-- Spring Boot Documentation
-- React Documentation
-- TailwindCSS
-- shadcn/ui
-- All open-source contributors
-
-## 📞 Support
-
-For support and queries:
-- Create an issue in the repository
-- Contact the development team
+### 📝 Code Style
+- Follow existing code patterns
+- Add comments for complex logic
+- Include tests for new features
+- Update documentation
 
 ---
 
-**Built with ❤️ in India**
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👥 Author
+
+**[Vedant Badwaik](https://github.com/BadwaikVedant)**
+- Full-Stack Developer
+- Java & React Specialist
+- Open Source Contributor
+
+---
+
+## 🙏 Acknowledgments
+
+- **Spring Boot Team** - Excellent framework
+- **React Team** - Amazing UI library  
+- **TailwindCSS** - Beautiful CSS framework
+- **shadcn/ui** - Beautiful components
+- **Three.js** - 3D graphics library
+- **All Contributors** - Making this project better
+
+---
+
+## 📞 Support & Contact
+
+- 📧 **Email**: vedant.badwaik@example.com
+- 💬 **Issues**: [Create an Issue](https://github.com/BadwaikVedant/fashionstore-e-commerce/issues)
+- 🐛 **Bug Reports**: [Report Bug](https://github.com/BadwaikVedant/fashionstore-e-commerce/issues/new?template=bug_report.md)
+- 💡 **Feature Requests**: [Request Feature](https://github.com/BadwaikVedant/fashionstore-e-commerce/issues/new?template=feature_request.md)
+
+---
+
+## 🌟 Show Your Support
+
+If you find this project helpful, please give it a ⭐️ on GitHub!
+
+---
+
+<div align="center">
+
+**🛍️ FashionStore - Modern E-commerce Solution**
+
+[![GitHub stars](https://img.shields.io/github/stars/BadwaikVedant/fashionstore-e-commerce.svg?style=social&label=Star)](https://github.com/BadwaikVedant/fashionstore-e-commerce)
+[![GitHub forks](https://img.shields.io/github/forks/BadwaikVedant/fashionstore-e-commerce.svg?style=social&label=Fork)](https://github.com/BadwaikVedant/fashionstore-e-commerce/fork)
+[![GitHub issues](https://img.shields.io/github/issues/BadwaikVedant/fashionstore-e-commerce.svg)](https://github.com/BadwaikVedant/fashionstore-e-commerce/issues)
+
+**Built with ❤️ using modern web technologies**
+
+</div>
