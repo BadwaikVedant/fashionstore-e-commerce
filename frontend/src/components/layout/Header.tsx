@@ -6,6 +6,7 @@ import { useAuthStore } from '@/store/authStore';
 import { useCartStore } from '@/store/cartStore';
 import { useState } from 'react';
 import AnimatedLogo from '@/components/AnimatedLogo';
+import { ThemeToggle } from '@/components/ThemeToggle';
 
 export function Header() {
   const { isAuthenticated, user, isAdmin, clearAuth } = useAuthStore();
@@ -50,6 +51,7 @@ export function Header() {
 
           {/* Right Actions */}
           <div className="flex items-center space-x-4">
+            <ThemeToggle />
             {isAuthenticated ? (
               <>
                 <Link to="/wishlist">
