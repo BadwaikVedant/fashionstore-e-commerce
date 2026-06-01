@@ -4,6 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { ArrowRight, TrendingUp, Star, Truck, Shield, HeadphonesIcon } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { ProductImage } from '@/components/ProductImage';
+import { Fashion3DModel } from '@/components/Fashion3DModel';
 
 export function Home() {
   const [gradientIndex, setGradientIndex] = useState(0);
@@ -140,6 +141,38 @@ export function Home() {
                   />
                 ))}
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3D Model Showcase */}
+      <section className="py-16 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <span className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+                Interactive 3D
+              </span>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                Experience Fashion in 3D
+              </h2>
+              <p className="text-muted-foreground text-lg mb-6">
+                Explore our signature shopping bag rendered in real time. Drag to
+                spin it around, or just watch it rotate. A taste of the immersive,
+                next-generation shopping experience we are building.
+              </p>
+              <Link to="/products">
+                <Button size="lg">
+                  Start Shopping <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </Link>
+            </div>
+            <div className="relative">
+              <Fashion3DModel className="w-full h-[420px] rounded-2xl overflow-hidden shadow-2xl border" />
+              <p className="text-center text-sm text-muted-foreground mt-3">
+                Drag the model to rotate it
+              </p>
             </div>
           </div>
         </div>
